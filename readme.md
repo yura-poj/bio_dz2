@@ -5,46 +5,57 @@
    Database: nr / non-redundant protein sequences
    Query: protein sequence CYCS Homo sapiens
    Max target sequences: 100
-3) 1
+3) 
+    1
    CYCS
    Homo sapiens
    человек разумный
+
    2
    CYCS
    Pan troglodytes
    шимпанзе обыкновенный
+
    3
    CYCS
    Mus musculus
    домовая мышь
+
    4
    CYCS
    Gallus gallus
    банкивская курица
+
    5
    CYCS
    Anolis carolinensis
    каролинский анолис
+
    6
    CYCS
    Xenopus tropicalis
    западная когтистая лягушка
+
    7
    CYCS
    Danio rerio
    данио-рерио
+
    8
    CYCS
    Latimeria chalumnae
    коморская латимерия
+
    9
    CYCS
    Drosophila melanogaster
    плодовая мушка
+
    10
    CYCS
    Caenorhabditis elegans
    нематода C. elegans
+
    11
    CYCS
    Strongylocentrotus purpuratus
